@@ -11,6 +11,8 @@ Needs of the moment:
 
 ### Prototype
 
+See milestone [here](https://github.com/interTwin-eu/T6.5-AI-and-ML/milestone/2)
+
 - **What?** A simple prototype for 6.5. This means that this is **not** a full DT workflow, for this first iteration.
 - **How good?** Simplified distributed ML, HPO for training and validation workflows. Research, at least, on how to deploy and validate a "living" ML model. 
 	- Interface with 6.1 is **simulated**.
@@ -29,6 +31,8 @@ Needs of the moment:
 
 ### Assess OpenEO as workflow composition
 
+See milestone [here](https://github.com/interTwin-eu/T6.5-AI-and-ML/milestone/3)
+
 - **What?** Assessment of OpenEO before and after 28th Feb, to provide requirements to connect 6.1 and 6.5. Also provide a feedback from physics use case, on the compatibility of OpenEO with their computation/data formats. This is of key importance.
 - **How good?** Reach a solid agreement
 	- Engage with OpenEO developers
@@ -46,6 +50,8 @@ Needs of the moment:
 
 
 ### D6.1
+
+See milestone [here](https://github.com/interTwin-eu/T6.5-AI-and-ML/milestone/4)
 
 - **What?** Prepare deliverable concerning requirements and modules definition for WP6 (functional requirements). Requirements analysis from stakeholder requirements (WP4), producing lower-level requirements for ourselves and a first conceptual design. 
 - **How well?** Collect good-quality high-level results from use cases, which are going to be analysed in the deliverable.
