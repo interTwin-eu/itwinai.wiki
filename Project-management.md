@@ -15,7 +15,6 @@ Needs of the moment:
 - **How good?** Simplified distributed ML, HPO for training and validation workflows. Research, at least, on how to deploy and validate a "living" ML model. 
 	- Interface with 6.1 is **simulated**.
 	- This does not have to be optimized: it is out first prototype for T6.5
-	- Detach from whole-WP6 discussions (overhead!)
 - **Why?** Learn by doing, learn bottom-up (Agile mindset).
 - **Deadline**: mid April
 
