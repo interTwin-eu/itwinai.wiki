@@ -1,0 +1,1 @@
+You can find architecture diagrams [here](https://github.com/interTwin-eu/architecture-diagrams)
