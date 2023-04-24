@@ -79,12 +79,14 @@ HPC: extend to Juelich or other HPC providers
 	- [ ] CMCC
 	- [ ] EMPP (Ilaria)
 - [ ] [UC] The summer student will integrate an use case
+- [ ] [HPC] deploy and adapt to FZJ
 
 ### 🏆Workflow v3 - Advanced AI training
 
 - [ ] [CP] New features for AI module: [`itwinai v0.4`](AI-module#itwinai-v04---tune)
 - [ ] [CP] **Buffer**: uncompleted tasks (from previous milestones).
 - [ ] [UC] **Buffer**: uncompleted use case integrations (from previous milestones).
+- [ ] [HPC] deploy and adapt to FZJ
 
 To be allocated:
 - [ ] [CP] Simple container for each step
