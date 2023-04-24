@@ -94,6 +94,7 @@ To be allocated:
 - [ ] [CP] SQAaaS
 - [ ] [CP] Advanced ML validation tools (e.g., [Deep Checks](https://deepchecks.com/)) 
 - [ ] [CP] Deployment of pre-trained ML model
+- [ ] [CP] New features for AI module: [`itwinai v0.5`](AI-module#itwinai-v05---kubernetes)
 
 ## Notes 📝
 
