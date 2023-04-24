@@ -55,7 +55,7 @@ HPC: extend to Juelich or other HPC providers
 - [x] Split tasks with Alex
 - [x] [CP] Decompose DT workflow into its fundamental steps: pre-processing and AI blocks
 - [ ] [CP] New features for AI module: [`itwinai v0.0`](AI-module#itwinai-v00---minimal-working-baseline-mwb)
-- [ ] [CP] New features for AI module: [[AI-module#itwinai-v01---consolidated-ai-training]]
+- [ ] [CP] New features for AI module: [`itwinai v0.1`](AI-module#itwinai-v01---consolidated-ai-training)
 - [ ] [CP]  [CWL](https://www.commonwl.org/) workflow composition and engine
 - [ ] [BP/UC] Support YAML configuration files
 - [ ] [UC] MNIST: image classification
@@ -64,13 +64,13 @@ HPC: extend to Juelich or other HPC providers
 
 ### 🏆Workflow v1 - Validate on CERN use case
 
-- [ ] [CP] New features for AI module: ![[ML training#`itwinai v0.2` - Import custom functionalities]]
+- [ ] [CP] New features for AI module: [`itwinai v0.2`](AI-module#itwinai-v02---import-custom-functionalities)
 - [ ] [UC] Integration of CERN use case (TensorFlow) reusing Kalliopi's progress on FZJ. 
 - [ ] [HPC] deploy and adapt to FZJ
 
 ### 🏆Workflow v2 - Scale to HPC
 
-- [ ] [CP] New features for AI module: ![[ML training#`itwinai v0.3` - HPC support]]
+- [ ] [CP] New features for AI module: [`itwinai v0.3`](AI-module#itwinai-v03---hpc-support)
 - [ ] Deploy workflow steps as containers
 - [ ] Integration with workflow engine (e.g., Airflow)
 - [ ] [UC] Integrate VIRGO, if available
@@ -82,7 +82,7 @@ HPC: extend to Juelich or other HPC providers
 
 ### 🏆Workflow v3 - Advanced AI training
 
-- [ ] [CP] New features for AI module: ![[ML training#`itwinai v0.4` - Tune]]
+- [ ] [CP] New features for AI module: [`itwinai v0.4`](AI-module#itwinai-v04---tune)
 - [ ] [CP] **Buffer**: uncompleted tasks (from previous milestones).
 - [ ] [UC] **Buffer**: uncompleted use case integrations (from previous milestones).
 
@@ -125,9 +125,6 @@ graph TD
 
 - Solid arrows: workflow direction
 - Dashed arrows: interactions
-- Components details
-	- [[Preprocessing]]
-	- [[ML training]]
 
 ### Use cases
 
