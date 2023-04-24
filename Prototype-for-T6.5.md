@@ -54,8 +54,8 @@ HPC: extend to Juelich or other HPC providers
 
 - [x] Split tasks with Alex
 - [x] [CP] Decompose DT workflow into its fundamental steps: pre-processing and AI blocks
-- [ ] [CP] New features for AI module: [[AI module#`itwinai v0.0` - Minimal working baseline (MWB)]]
-- [ ] [CP] New features for AI module: ![[ML training#`itwinai v0.1` - Consolidated AI training]]
+- [ ] [CP] New features for AI module: [[AI-module#itwinai-v00---minimal-working-baseline-mwb]]
+- [ ] [CP] New features for AI module: [[AI-module#itwinai-v01---consolidated-ai-training]]
 - [ ] [CP]  [CWL](https://www.commonwl.org/) workflow composition and engine
 - [ ] [BP/UC] Support YAML configuration files
 - [ ] [UC] MNIST: image classification
