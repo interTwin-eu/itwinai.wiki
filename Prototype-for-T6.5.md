@@ -16,7 +16,7 @@ gantt
     axisFormat %d %b
     title       Prototype
     %% todayMarker stroke-width:5px,stroke:#0f0,opacity:0.5
-    tickInterval 4day
+    tickInterval 5day
     %% excludes    weekends
     %% (`excludes` accepts specific dates in YYYY-MM-DD format, days of the week ("sunday") or "weekends", but not the word "weekdays".)
     
