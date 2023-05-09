@@ -12,3 +12,5 @@ and providing state-of-the-art MLOps practices.
 We call this platform `itwinai`.
 
 The user is going to provide as input an set of configuration files, to fully describe ML workflows, in the context of digital twin (DT) applications.
+
+![image](https://user-images.githubusercontent.com/48362942/237031079-63043821-359d-4b03-b1d6-e03ddcb7ce5b.png)
