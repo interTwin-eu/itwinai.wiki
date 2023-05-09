@@ -1,1 +1,4 @@
-You can find architecture diagrams [here](https://github.com/interTwin-eu/architecture-diagrams) and [here](https://github.com/interTwin-eu/architecture-diagrams/tree/main/C4%20diagrams%20for%20T6.5)
+You can find architecture diagrams for interTwin
+[here](https://github.com/interTwin-eu/architecture-diagrams)
+and for AI/ML workflows
+[here](https://github.com/interTwin-eu/architecture-diagrams/tree/main/C4%20diagrams%20for%20T6.5).

@@ -2,12 +2,12 @@
 
 ![image](https://user-images.githubusercontent.com/48362942/233921207-710c4ceb-5da8-437b-82ff-55b72d866360.png)
 
-
 ### `itwinai` - DTE's AI module
 
 Below we present the planned improvements and features for versions of the AI module. At the end of each release, we plan to validate the prototype by deploying it on an HPC centre (e.g., FZJ).
 
 #### `itwinai v0.0` - Minimal working baseline (MWB)
+
 - Input dataset path
 - Pytorch Lightning (PL) Model name: already available inside `itwinai` module. Just need to be imported
 - Simple numeric hyperparams: learning rate, batch size
@@ -15,14 +15,15 @@ Below we present the planned improvements and features for versions of the AI mo
 - No logs are saved
 
 #### `itwinai v0.1` - Consolidated AI training
+
 - Output logs path/URI
 - Mlflow: logs saved to local filesystem
-	- Log metrics (metrics logger)
-	- Save model parameters
+  - Log metrics (metrics logger)
+  - Save model parameters
 - Hyperparams:
-	- Optimizer name (standard only, to be imported form torch)
-	- Scheduler name (standard only, to be imported form torch)
-	- PL callbacks
+  - Optimizer name (standard only, to be imported form torch)
+  - Scheduler name (standard only, to be imported form torch)
+  - PL callbacks
 
 #### `itwinai v0.2` - Import custom functionalities
 
@@ -33,10 +34,11 @@ Below we present the planned improvements and features for versions of the AI mo
 - TensorFlow support
 
 #### `itwinai v0.3` - HPC support
+
 - Distributed ML
-	- Torch DDP
-	- Horovod
--  Containers and integration with workflow engine (e.g., Apache airflow)
+  - Torch DDP
+  - Horovod
+- Containers and integration with workflow engine (e.g., Apache airflow)
 
 #### `itwinai v0.4` - Tune
 
@@ -45,9 +47,11 @@ Below we present the planned improvements and features for versions of the AI mo
 #### `itwinai v0.5` - Kubernetes
 
 Needs Kubernetes on the infra
-- Mlflow full deployment: 
-	- SQL service
-	- S3 object storage service
+
+- Mlflow full deployment:
+  - SQL service
+  - S3 object storage service
 
 To be allocated:
+
 - Online ML
