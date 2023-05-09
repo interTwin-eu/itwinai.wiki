@@ -1,6 +1,6 @@
 ## Overview
 
-![image](https://user-images.githubusercontent.com/48362942/233921207-710c4ceb-5da8-437b-82ff-55b72d866360.png)
+![image](img/user-platform%20interaction.png)
 
 ### `itwinai` - DTE's AI module
 
