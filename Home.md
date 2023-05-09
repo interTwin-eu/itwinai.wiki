@@ -11,6 +11,12 @@ and providing state-of-the-art MLOps practices.
 
 We call this platform `itwinai`.
 
-The user is going to provide as input an set of configuration files, to fully describe ML workflows, in the context of digital twin (DT) applications.
+The user is going to provide as input an set of configuration files, to fully describe ML workflows, in the context of digital twin (DT) applications. itwinai platform produces as output a visualization of ML metrics produced by executing the input ML configuration. As a result of ML training, the best model (on validation set) is saved to the Models Registry for future inference jobs.
 
-![image](https://user-images.githubusercontent.com/48362942/237031079-63043821-359d-4b03-b1d6-e03ddcb7ce5b.png)
+![image](img/user-platform%20interaction%20full.png)
+
+### Simulating a whole workflow
+
+@MrGweep please integrate with CWL.
+
+A DT workflow is more than ML. Generally speaking, MLOps can be considered just as a step of a larger DT workflow
