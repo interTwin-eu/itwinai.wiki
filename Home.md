@@ -11,14 +11,27 @@ and providing state-of-the-art MLOps practices.
 
 We call this platform `itwinai`.
 
-The user is going to provide as input an set of configuration files, to fully describe ML workflows, in the context of digital twin (DT) applications. itwinai platform produces as output a visualization of ML metrics produced by executing the input ML configuration. As a result of ML training, the best model (on validation set) is saved to the Models Registry for future inference jobs.
+The user is going to provide as input an set of configuration files, to fully describe ML workflows,
+in the context of digital twin (DT) applications. itwinai platform produces as output a
+visualization of ML metrics produced by executing the input ML configuration. As a result of ML
+training, the best model (on validation set) is saved to the Models Registry for future inference jobs.
 
 ![image](img/user-platform%20interaction%20full.png)
 
-### Simulating a whole workflow
+### Simulating a whole DT workflow
 
 @MrGweep please integrate with CWL.
 
-A DT workflow is more than ML. Generally speaking, MLOps can be considered just as a step of a larger DT workflow
+A DT workflow is more than ML. Generally speaking, MLOps (like training and validation, prediction,
+ML model lifecycle management), can be considered just as a step of a larger DT workflow.
 
-![image](https://user-images.githubusercontent.com/48362942/237035125-2717e48e-c6f2-49af-aa7d-315397444ee3.png)
+![image](img/cwl-workflow.png)
+
+In itwinai platform, we focus mainly on the MLOps step, simulating or oversimplifying all the rest
+(e.g., pre-processing, user authentication).
+
+### How to integrate a new use case
+
+To integrate an existing use case in itwinai platform, the ML engineer rewrites her ML experiments
+according to a format supported by itwinai. Some examples can be found by looking at the use cases
+already integrated [here](https://github.com/interTwin-eu/T6.5-AI-and-ML/tree/main/use-cases).
