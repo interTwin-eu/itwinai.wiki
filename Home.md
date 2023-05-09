@@ -20,3 +20,5 @@ The user is going to provide as input an set of configuration files, to fully de
 @MrGweep please integrate with CWL.
 
 A DT workflow is more than ML. Generally speaking, MLOps can be considered just as a step of a larger DT workflow
+
+![image](https://user-images.githubusercontent.com/48362942/237035125-2717e48e-c6f2-49af-aa7d-315397444ee3.png)
