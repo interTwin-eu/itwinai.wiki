@@ -1,0 +1,7 @@
+{
+    "recommendations": [
+        "streetsidesoftware.code-spell-checker",
+        "dlyz.md-link-checker",
+        "davidanson.vscode-markdownlint"
+    ]
+}

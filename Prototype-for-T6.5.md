@@ -55,51 +55,51 @@ HPC: extend to Juelich or other HPC providers
 ### 🏆Workflow v0 - Minimal working baseline (MWB)
 
 - [x] Split tasks with Alex
-- [x] [CP] Decompose DT workflow into its fundamental steps: pre-processing and AI blocks
-- [ ] [CP] New features for AI module: [`itwinai v0.0`](AI-module.md#itwinai-v00---minimal-working-baseline-mwb)
-- [ ] [CP] New features for AI module: [`itwinai v0.1`](AI-module.md#itwinai-v01---consolidated-ai-training)
-- [ ] [CP]  [CWL](https://www.commonwl.org/) workflow composition and engine
-- [ ] [BP/UC] Support YAML configuration files
-- [ ] [UC] MNIST: image classification
-- [ ] [CP] PyTorch support
-- [ ] [HPC] Deploy and adapt to FZJ
+- [x] \[CP\] Decompose DT workflow into its fundamental steps: pre-processing and AI blocks
+- [ ] \[CP\] New features for AI module: [`itwinai v0.0`](AI-module.md#itwinai-v00---minimal-working-baseline-mwb)
+- [ ] \[CP\] New features for AI module: [`itwinai v0.1`](AI-module.md#itwinai-v01---consolidated-ai-training)
+- [ ] \[CP\]  [CWL](https://www.commonwl.org/) workflow composition and engine
+- [ ] \[BP/UC\] Support YAML configuration files
+- [ ] \[UC\] MNIST: image classification
+- [ ] \[CP\] PyTorch support
+- [ ] \[HPC\] Deploy and adapt to FZJ
 
 ### 🏆Workflow v1 - Validate on CERN use case
 
-- [ ] [CP] New features for AI module: [`itwinai v0.2`](AI-module.md#itwinai-v02---import-custom-functionalities)
-- [ ] [UC] Integration of CERN use case (TensorFlow) reusing Kalliopi's progress on FZJ.
-- [ ] [HPC] deploy and adapt to FZJ
+- [ ] \[CP\] New features for AI module: [`itwinai v0.2`](AI-module.md#itwinai-v02---import-custom-functionalities)
+- [ ] \[UC\] Integration of CERN use case (TensorFlow) reusing Kalliopi's progress on FZJ.
+- [ ] \[HPC\] deploy and adapt to FZJ
 
 ### 🏆Workflow v2 - Scale to HPC
 
-- [ ] [CP] New features for AI module: [`itwinai v0.3`](AI-module.md#itwinai-v03---hpc-support)
+- [ ] \[CP\] New features for AI module: [`itwinai v0.3`](AI-module.md#itwinai-v03---hpc-support)
 - [ ] Deploy workflow steps as containers
 - [ ] Integration with workflow engine (e.g., Airflow)
-- [ ] [UC] Integrate VIRGO, if available
-- [ ] [UC] Integrate EO use case (one of the following):
+- [ ] \[UC\] Integrate VIRGO, if available
+- [ ] \[UC\] Integrate EO use case (one of the following):
   - [ ] Ask interTwin (e.g., Charis)
   - [ ] CMCC
   - [ ] EMPP (Ilaria)
-- [ ] [UC] The summer student will integrate an use case
-- [ ] [HPC] deploy and adapt to FZJ
+- [ ] \[UC\] The summer student will integrate an use case
+- [ ] \[HPC\] deploy and adapt to FZJ
 
 ### 🏆Workflow v3 - Advanced AI training
 
-- [ ] [CP] New features for AI module: [`itwinai v0.4`](AI-module.md#itwinai-v04---tune)
-- [ ] [CP] **Buffer**: uncompleted tasks (from previous milestones).
-- [ ] [UC] **Buffer**: uncompleted use case integrations (from previous milestones).
-- [ ] [HPC] deploy and adapt to FZJ
+- [ ] \[CP\] New features for AI module: [`itwinai v0.4`](AI-module.md#itwinai-v04---tune)
+- [ ] \[CP\] **Buffer**: uncompleted tasks (from previous milestones).
+- [ ] \[UC\] **Buffer**: uncompleted use case integrations (from previous milestones).
+- [ ] \[HPC\] deploy and adapt to FZJ
 
 To be allocated:
 
-- [ ] [CP] Simple container for each step
-- [ ] [CP] Online ML (e.g., training)
+- [ ] \[CP\] Simple container for each step
+- [ ] \[CP\] Online ML (e.g., training)
 - [ ]  Get access to K8s at CERN
-- [ ] [CP] Introduce K8s APIs
-- [ ] [CP] SQAaaS
-- [ ] [CP] Advanced ML validation tools (e.g., [Deep Checks](https://deepchecks.com/))
-- [ ] [CP] Deployment of pre-trained ML model
-- [ ] [CP] New features for AI module: [`itwinai v0.5`](AI-module.md#itwinai-v05---kubernetes)
+- [ ] \[CP\] Introduce K8s APIs
+- [ ] \[CP\] SQAaaS
+- [ ] \[CP\] Advanced ML validation tools (e.g., [Deep Checks](https://deepchecks.com/))
+- [ ] \[CP\] Deployment of pre-trained ML model
+- [ ] \[CP\] New features for AI module: [`itwinai v0.5`](AI-module.md#itwinai-v05---kubernetes)
 
 ## Notes 📝
 
