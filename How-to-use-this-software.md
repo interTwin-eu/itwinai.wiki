@@ -25,13 +25,41 @@ TODO:
 
 Implement use case-specific steps. Note that AI/ML workflows will be addressed in the next step, and they can be implemented a bit more easily.
 
-TODO: provide example
+Each step of a workflow is characterized by its python virtual environment (PVE) and a command to be executed in that environment. A command can be implemented by providing, for instance, a python script to be executed in some PVE.
+
+To execute a step, the workflow engine will run something like:
+
+```bash
+conda run -p PATH_TO_STEP_ENV CMD --input INPUT --output OUTPUT [--param1 PARAM_1_VAL ... --paramN PARAM_N_VAL]
+```
+
+Where:
+
+- `PATH_TO_STEP_ENV` is the path to the PVE (conda) for this step.
+- `CMD` is the command to execute in that PVE.
+- `INPUT` is the path to the input dataset for this step.
+- `OUTPUT` is the path to where to write the output of this step.
+- The developer can use additional parameters to enrich the input of the workflow step
+
+*Example*: in the MNIST toy use case, the preprocessing step is implemented by a python script, which downloads and splits the MNIST dataset in a specific location. Using a command similar to:
+
+```bash
+conda run -p ./use-cases/mnist/.venv-preproc \
+    python ./use-cases/mnist/mnist-preproc.py \
+    --input null \
+    --output ./data/mnist/preproc-images-inference
+```
 
 ## 4. Define AI/ML workflow
 
-There are two configuration files to write:
+AI/ML workflows are implemented by the `itwinai` module. The DT developer who wants to include a new use case has to provide
+only a reduced amount of code to describe its neural network, plus some configuration files.
 
-- One for high-level definition of ML workflow
+TODO: explain how to provide a neural network arch (e.g., PL)
+
+The developer must define two configuration files to access `itwinai` functionalities:
+
+- One for high-level definition of ML workflow.
 - Another specific for ML training, or inference.
 
 TODO: document AI configuration files
