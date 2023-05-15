@@ -56,8 +56,8 @@ HPC: extend to Juelich or other HPC providers
 
 - [x] Split tasks with Alex
 - [x] \[CP\] Decompose DT workflow into its fundamental steps: pre-processing and AI blocks
-- [ ] \[CP\] New features for AI module: [`itwinai v0.0`](AI-module.md#itwinai-v00---minimal-working-baseline-mwb)
-- [ ] \[CP\] New features for AI module: [`itwinai v0.1`](AI-module.md#itwinai-v01---consolidated-ai-training)
+- [ ] \[CP\] New features for AI module: [`itwinai v0.0`](AI-module#itwinai-v00---minimal-working-baseline-mwb)
+- [ ] \[CP\] New features for AI module: [`itwinai v0.1`](AI-module#itwinai-v01---consolidated-ai-training)
 - [ ] \[CP\]  [CWL](https://www.commonwl.org/) workflow composition and engine
 - [ ] \[BP/UC\] Support YAML configuration files
 - [ ] \[UC\] MNIST: image classification
@@ -66,13 +66,13 @@ HPC: extend to Juelich or other HPC providers
 
 ### 🏆Workflow v1 - Validate on CERN use case
 
-- [ ] \[CP\] New features for AI module: [`itwinai v0.2`](AI-module.md#itwinai-v02---import-custom-functionalities)
+- [ ] \[CP\] New features for AI module: [`itwinai v0.2`](AI-module#itwinai-v02---import-custom-functionalities)
 - [ ] \[UC\] Integration of CERN use case (TensorFlow) reusing Kalliopi's progress on FZJ.
 - [ ] \[HPC\] deploy and adapt to FZJ
 
 ### 🏆Workflow v2 - Scale to HPC
 
-- [ ] \[CP\] New features for AI module: [`itwinai v0.3`](AI-module.md#itwinai-v03---hpc-support)
+- [ ] \[CP\] New features for AI module: [`itwinai v0.3`](AI-module#itwinai-v03---hpc-support)
 - [ ] Deploy workflow steps as containers
 - [ ] Integration with workflow engine (e.g., Airflow)
 - [ ] \[UC\] Integrate VIRGO, if available
@@ -85,7 +85,7 @@ HPC: extend to Juelich or other HPC providers
 
 ### 🏆Workflow v3 - Advanced AI training
 
-- [ ] \[CP\] New features for AI module: [`itwinai v0.4`](AI-module.md#itwinai-v04---tune)
+- [ ] \[CP\] New features for AI module: [`itwinai v0.4`](AI-module#itwinai-v04---tune)
 - [ ] \[CP\] **Buffer**: uncompleted tasks (from previous milestones).
 - [ ] \[UC\] **Buffer**: uncompleted use case integrations (from previous milestones).
 - [ ] \[HPC\] deploy and adapt to FZJ
@@ -99,7 +99,7 @@ To be allocated:
 - [ ] \[CP\] SQAaaS
 - [ ] \[CP\] Advanced ML validation tools (e.g., [Deep Checks](https://deepchecks.com/))
 - [ ] \[CP\] Deployment of pre-trained ML model
-- [ ] \[CP\] New features for AI module: [`itwinai v0.5`](AI-module.md#itwinai-v05---kubernetes)
+- [ ] \[CP\] New features for AI module: [`itwinai v0.5`](AI-module#itwinai-v05---kubernetes)
 
 ## Notes 📝
 
@@ -124,8 +124,8 @@ graph TD
  ai_depl -.-> |Loads from| reg
  qual -.-> |Validates| ai_depl
 
- %%click preproc href "obsidian://vault/CERN/InterTwin/Proj/Prototype/Preprocessing.md"
- %%click ai href "obsidian://vault/CERN/InterTwin/Proj//Prototype/ML%20training.md"
+ %%click preproc href "obsidian://vault/CERN/InterTwin/Proj/Prototype/Preprocessing"
+ %%click ai href "obsidian://vault/CERN/InterTwin/Proj//Prototype/ML%20training"
 ```
 
 - Solid arrows: workflow direction

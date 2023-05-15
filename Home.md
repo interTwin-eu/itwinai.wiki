@@ -5,9 +5,9 @@ is intended to support general-purpose MLOps for digital twin use cases in inter
 
 Additional resources include:
 
-- Detailed instructions on [How to use this software](How-to-use-this-software.md)
+- Detailed instructions on [How to use this software](How-to-use-this-software).
 - Roadmap towards a prototype for T6.5 AI workflows for
-digital twins here: [Prototype for T6.5](Prototype-for-T6.5.md).
+digital twins here: [Prototype for T6.5](Prototype-for-T6.5).
 
 ## Overview: platform for machine learning workflows in digital twins
 
