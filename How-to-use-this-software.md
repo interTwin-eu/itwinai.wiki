@@ -16,6 +16,19 @@ You can define one or more workflows for your DT use case (e.g., ML training, ML
 
 To begin with, you can start by looking at an example of the [MNIST toy use case](https://github.com/interTwin-eu/T6.5-AI-and-ML/tree/main/use-cases/mnist).
 
+The workflow can be defined in two different styles: classical style and CWL style.
+The classical style is described in the top of the .yml (`training-workflow.yml`) file:
+The datasets section defines the input and output datasets of the workflow. There are two datasets defined in this workflow: `preproc-images-train` and `ml-logs`.
+The `preproc-images-train` dataset is the output of the preprocessing step and contains preprocessed image data for training. The `ml-logs` dataset contains logs generated during machine learning training.
+The `steps` section defines the two steps of the workflow.
+Step 1: Preprocessing
+The first step is named preprocessing and uses the `mnist-preproc.py` script to preprocess the MNIST dataset. It takes no input, generates an output dataset named `preproc-images-train`, and uses an environment defined in a YAML file named `preproc-env.yml` located in the `./use-cases/mnist` directory.
+Step 2: ML Training
+The second step is named ml-training and trains a machine learning model using the preprocessed image data generated in the first step. The training is performed using the train command from the `itwinai` tool. The input dataset is `preproc-images-train`, and the output is `ml-logs`. The step uses an environment defined in a YAML file named `training-env.yml` located in the `./ai` directory. The machine learning model is configured using the `mnist-ai.yml` file located in the `./use-cases/mnist` directory.
+
+
+
+
 TODO:
 
 - introduce and describe each workflow configuration file
