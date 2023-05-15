@@ -1,9 +1,15 @@
 Welcome to the T6.5-AI-and-ML wiki!
 
-More info about the roadmap towards a prototype for T6.5 AI workflows for
+Below we  you are going to find an overview of interTwin's AI/ML workflows component. This platform
+is intended to support general-purpose MLOps for digital twin use cases in interTwin.
+
+Additional resources include:
+
+- Detailed instructions on [How to use this software](How-to-use-this-software.md)
+- Roadmap towards a prototype for T6.5 AI workflows for
 digital twins here: [Prototype for T6.5](Prototype-for-T6.5.md).
 
-## Platform for machine learning workflows in digital twins
+## Overview: platform for machine learning workflows in digital twins
 
 The goal of this platform is to provide ML researchers with an easy-to-use endpoint
 to manage general-purpose machine learning (ML) workflows, with limited engineering overhead,

@@ -1,6 +1,6 @@
 ## TL;DR 🏷️
 
-Prototype for interTwin AI workflows. Simulate whole AI-centric digital twin workflows, with a special attention to the AI component. The other steps in the workflows are simulated or simplified.
+Planning for interTwin AI workflows prototype. Simulate whole AI-centric digital twin workflows, with a special attention to the AI component. The other steps in the workflows are simulated or simplified.
 
 **Goal**: learn by doing (HPC, MLOps), show that steps of a main DT workflows can be containerized.
 
