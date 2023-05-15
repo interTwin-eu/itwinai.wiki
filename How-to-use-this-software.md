@@ -69,8 +69,10 @@ TODO: document AI configuration files
 Once a workflow has been configured, it can be run by executing `run-workflow.py` in the root of this repo:
 
 ```bash
-conda run -p ./.venv python run-workflow.py -f ./use-cases/mnist/training-workflow.yml
+conda run -p ./.venv python run-workflow.py -f WORKFLOW_DEFINITION_FILE
 ```
+
+*Example*: `WORKFLOW_DEFINITION_FILE` could be `./use-cases/mnist/training-workflow.yml`, for MNIST ty use case.
 
 This script performs two main actions:
 
