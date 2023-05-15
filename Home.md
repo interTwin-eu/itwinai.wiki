@@ -26,8 +26,6 @@ training, the best model (on validation set) is saved to the Models Registry for
 
 ### Simulating a whole DT workflow
 
-@MrGweep please integrate with CWL.
-
 A DT workflow is more than ML. Generally speaking, MLOps (like training and validation, prediction,
 ML model lifecycle management), can be considered just as a step of a larger DT workflow.
 
@@ -36,8 +34,12 @@ ML model lifecycle management), can be considered just as a step of a larger DT 
 In itwinai platform, we focus mainly on the MLOps step, simulating or oversimplifying all the rest
 (e.g., pre-processing, user authentication).
 
+For further details on how to define a DT workflow in itwinai, follow [this guide](How-to-use-this-software#2-define-a-dt-workflow).
+
 ### How to integrate a new use case
 
 To integrate an existing use case in itwinai platform, the ML engineer rewrites her ML experiments
 according to a format supported by itwinai. Some examples can be found by looking at the use cases
 already integrated [here](https://github.com/interTwin-eu/T6.5-AI-and-ML/tree/main/use-cases).
+
+A detailed guide on how to integrate a new use case in itwinai can be found [here](How-to-use-this-software).
