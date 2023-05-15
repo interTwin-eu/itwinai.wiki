@@ -162,7 +162,7 @@ lr_scheduler:
 
 At the moment, TensorFlow models are not supported.
 
-TODO: document configuration files
+TODO: document configuration files for TensorFlow
 
 ## 5. Run the workflow
 
