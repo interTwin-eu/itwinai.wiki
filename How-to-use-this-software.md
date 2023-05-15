@@ -72,11 +72,16 @@ Once a workflow has been configured, it can be run by executing `run-workflow.py
 conda run -p ./.venv python run-workflow.py -f WORKFLOW_DEFINITION_FILE
 ```
 
-*Example*: `WORKFLOW_DEFINITION_FILE` could be `./use-cases/mnist/training-workflow.yml`, for MNIST ty use case.
-
 This script performs two main actions:
 
 1. Deploy ste steps of a workflow as python environments, managed with Conda.
 2. Run a workflow step-by-step, following the directives given in the config file.
 
 A workflow can be executed following CWL definition, adding the `--cwl` flag to the command above.
+
+See some examples of workflow executions in [`examples.sh`](https://github.com/interTwin-eu/T6.5-AI-and-ML/blob/main/examples.sh) , for instance:
+
+```bash
+# Run workflow for MNIST toy use case
+conda run -p ./.venv python run-workflow.py -f ./use-cases/mnist/training-workflow.yml
+```
