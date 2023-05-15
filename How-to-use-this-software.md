@@ -31,14 +31,6 @@ The `preprocessEnvironment` section defines the environment required to run the 
 Training
 The `trainingConfig` section defines the configuration for the machine learning model. It is a file named `mnist-ai.yml` located in the `./use-cases/mnist` directory. The `trainingEnvironment` section defines the environment required to run the machine learning training. It is a directory named `.venv-training` located in the `./ai` directory. The `trainingCommand` section defines the command to run the training.
 
-
-
-
-TODO:
-
-- introduce and describe each workflow configuration file
-- document the format of each config file
-
 ## 3. Develop each step
 
 Implement use case-specific steps. Note that AI/ML workflows will be addressed in the next step, and they can be implemented a bit more easily.
