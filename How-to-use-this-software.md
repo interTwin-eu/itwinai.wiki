@@ -16,18 +16,87 @@ You can define one or more workflows for your DT use case (e.g., ML training, ML
 
 To begin with, you can start by looking at an example of the [MNIST toy use case](https://github.com/interTwin-eu/T6.5-AI-and-ML/tree/main/use-cases/mnist).
 
-The workflow can be defined in two different styles: classical style and CWL style.
-The classical style is described in the top of the .yml (`training-workflow.yml`) file. It is composed of the `datasets` and `steps` sections.
+The workflow is defined in the `training-workflow.yml` file and is written in two different styles: classical style and CWL style. Which of the two is used is defined by setting the `--cwl` flag (explained [below](#5-run-the-workflow)).
+The classical style is described in the top and is composed of the `datasets` and `steps` sections:
+
+```yaml
+#Workflow definition in classical style
+datasets:
+  preproc-images-train:
+    location: ./data/mnist/preproc-images-train
+  ml-logs:
+    location: ./data/mnist/ml-logs
+```
 
 The datasets section defines the input and output datasets of the workflow. There are two datasets defined in this workflow: `preproc-images-train` and `ml-logs`.
 The `preproc-images-train` dataset is the output of the preprocessing step and contains preprocessed image data for training. The `ml-logs` dataset contains logs generated during machine learning training.
 
-The `steps` section defines the two steps of the workflow.
+The `steps` section defines the two steps of the workflow:
+
+```yaml
+steps:
+  - preprocessing:
+      input: null
+      output: preproc-images-train
+      command: python ./use-cases/mnist/mnist-preproc.py
+      env: 
+        file: ./use-cases/mnist/preproc-env.yml
+        prefix: ./use-cases/mnist/.venv-preproc
+        source: null
+      params: null
+  - ml-training:
+      input: preproc-images-train
+      output: ml-logs
+      # command: python ./ai/ai-training.py
+      command: itwinai train
+      env: 
+        file: ./ai/training-env.yml
+        prefix: ./ai/.venv-training
+        source: ./ai
+      params:
+        config: ./use-cases/mnist/mnist-ai.yml
+```
+
 Step 1 is named `Preprocessing` and uses the `mnist-preproc.py` script to preprocess the MNIST dataset. It takes no input, generates an output dataset named `preproc-images-train`, and uses an environment defined in a YAML file named `preproc-env.yml` located in the `./use-cases/mnist` directory.
 Step 2 is named `ml-training` and and trains a machine learning model using the preprocessed image data generated in the first step. The training is performed using the train command from the `itwinai` tool. The input dataset is `preproc-images-train`, and the output is `ml-logs`. The step uses an environment defined in a YAML file named `training-env.yml` located in the `./ai` directory. The machine learning model is configured using the `mnist-ai.yml` file located in the `./use-cases/mnist` directory.
 
-In the CWL style, the workflow is defined in the bottom of the .yml (`training-workflow.yml`) file. The `workflowFileCWL` section defines the path to the CWL file that contains the workflow definition.
-The `preprocessEnvironment` section defines the environment required to run the `mnist-preproc.py` script. It is a directory named `.venv-preproc`. The `preprocessScript` section defines the path to the script.
+The CWL style workflow is defined in the bottom of the `training-workflow.yml` file:
+
+```yaml
+#Workflow definition in CWL style
+
+workflowFileCWL: use-cases/mnist/workflow.cwl
+
+preprocessEnvironment:
+  class: Directory
+  path: .venv-preproc
+
+preprocessScript:
+  class: File
+  path: mnist-preproc.py
+
+#Placeholder for input dataset
+# preprocessInput:
+#   class: Directory
+#   path:
+
+preprocessOutput:
+  class: Directory
+  path: ../../data/mnist/preproc-images-train
+
+#training step
+trainingConfig:
+  class: File
+  path: mnist-ai.yml
+
+trainingEnvironment:
+  class: Directory
+  path: ../../ai/.venv-training
+
+trainingCommand: train
+```
+
+The `workflowFileCWL` section defines the path to the CWL file that contains the workflow definition. The `preprocessEnvironment` section defines the environment required to run the `mnist-preproc.py` script. It is a directory named `.venv-preproc`. The `preprocessScript` section defines the path to the script.
 Training
 The `trainingConfig` section defines the configuration for the machine learning model. It is a file named `mnist-ai.yml` located in the `./use-cases/mnist` directory. The `trainingEnvironment` section defines the environment required to run the machine learning training. It is a directory named `.venv-training` located in the `./ai` directory. The `trainingCommand` section defines the command to run the training.
 
