@@ -55,14 +55,104 @@ conda run -p ./use-cases/mnist/.venv-preproc \
 AI/ML workflows are implemented by the `itwinai` module. The DT developer who wants to include a new use case has to provide
 only a reduced amount of code to describe its neural network, plus some configuration files.
 
-TODO: explain how to provide a neural network arch (e.g., PL)
+The developer must implement the neural network she wants to train and include it inside [`itwinai`](https://github.com/interTwin-eu/T6.5-AI-and-ML/tree/main/ai/src/itwinai) module. For instance, see the example of [LitMNIST model](https://github.com/interTwin-eu/T6.5-AI-and-ML/blob/1415206433938a1bd34a7dac7a9d155106eabcdd/ai/src/itwinai/plmodels/mnist.py#L15). Once a model has been included inside the `itwinai` python module, then it can be imported during training. In the future, `itwinai` will support also neural networks not provided out-of-the-box by `itwinai`.
 
 The developer must define two configuration files to access `itwinai` functionalities:
 
-- One for high-level definition of ML workflow.
-- Another specific for ML training, or inference.
+1. One for high-level definition of ML workflow.
+1. Another specific for ML training, or inference.
 
-TODO: document AI configuration files
+### 1. MLOps configuration
+
+First of all, the developer must provide some high-level MLOps configuration for the use case she wants to integrate.
+An example configuration file is provided below, where the fields have been replaced with their respective description:
+
+```yaml
+# Configuration file of AI workflows for X use case
+
+# Training configuration
+train-config:
+  type: can be 'lightning' or 'tf', depending whether the neural network is defined in PyTorch Lightning or TensorFlow. At the moment, only 'lightning' is supported.
+  path: path to the training configuration (YAML) file. It is in a format coherent with the type of training framework of choice (i.e., lightning or tf).
+
+# Mlflow logger configuration
+logger:
+  experiment_name: Unique name for an experiment, to group all similar runs under the same experiment
+  description: Description for this specific run.
+  log_every_n_epoch: how often to log (epochs)
+  log_every_n_steps: how often to log (steps, i.e., batches)
+  registered_model_name: Unique name used in Models Registry to identify an ML model. If given, it is automatically registered in the Models Registry.
+```
+
+### 2. Framework-specific configuration
+
+Depending on whether you are using PyTorch Lightning or TensorFlow, you may need to provide a different ML configuration.
+
+#### PyTorch Lightning
+
+When using PyTorch Lightning (PL) ML framework, the training configuration is easy to define, as it follows the schema pre-defined by lightning authors for the PL CLI. See its documentation [here](https://pytorch-lightning.readthedocs.io/en/1.6.5/common/lightning_cli.html#trainer-callbacks-and-arguments-with-class-type), [here](https://pytorch-lightning.readthedocs.io/en/1.6.5/common/lightning_cli.html#trainer-callbacks-and-arguments-with-class-type), [here](https://pytorch-lightning.readthedocs.io/en/1.6.5/common/lightning_cli.html#multiple-models-and-or-datasets), and [here](https://pytorch-lightning.readthedocs.io/en/1.6.5/common/lightning_cli.html#optimizers-and-learning-rate-schedulers).
+
+An example taken from [MNIST use case](https://github.com/interTwin-eu/T6.5-AI-and-ML/tree/main/use-cases/mnist):
+
+```yaml
+# lightning.pytorch==2.0.1.post0
+seed_everything: 4231162351
+
+# Lightning Trainer configuration
+trainer:
+  accelerator: auto # E.g., 'çpu', 'gpu' 
+  devices: auto # Which devices to use (e.g., GPU number)
+  num_nodes: 1 # Number of computing nodes (distributed training)
+  
+  # MLFlow logger (initial) configuration.
+  # To be completed with run details, later on
+  logger:
+    class_path: lightning.pytorch.loggers.MLFlowLogger
+    init_args:
+      experiment_name: lightning_logs
+      save_dir: ./mlruns 
+  
+  # Callbacks: some of the most interesting out-of-the-box capabilities from PyTorch Lightning
+  callbacks:
+    - class_path: lightning.pytorch.callbacks.early_stopping.EarlyStopping
+      init_args:
+        monitor: val_loss
+        patience: 2
+    - class_path: lightning.pytorch.callbacks.lr_monitor.LearningRateMonitor
+      init_args:
+        logging_interval: step
+
+  max_epochs: 5 # Max number of training epochs
+
+
+# Configuration for Lightning Model subclass: the model to train
+model:
+  class_path: itwinai.plmodels.mnist.LitMNIST # Path to the class of the ML model (PyTorch Lightning) to train 
+  # Constructor args for itwinai.plmodels.mnist.LitMNIST
+  init_args:
+    data_dir: ./data/mnist/preproc-images-train
+    hidden_size: 64
+    learning_rate: 0.0002
+    batch_size: 32
+
+# Torch Optimizer configuration: choose optimizer and define its hyper-parameters
+optimizer:
+  class_path: torch.optim.AdamW
+  init_args:
+    lr: 0.001 # Overrides learning_rate argument provided for itwinai.plmodels.mnist.LitMNIST constructor argument 
+
+# Torch LR scheduler configuration: choose learning rate scheduler
+lr_scheduler:
+  class_path: torch.optim.lr_scheduler.ExponentialLR
+  init_args:
+    gamma: 0.1
+```
+
+#### TensorFlow
+
+At the moment, TensorFlow models are not supported.
+
+TODO: document configuration files
 
 ## 5. Run the workflow
 
