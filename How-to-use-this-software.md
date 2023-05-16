@@ -259,5 +259,5 @@ If you want to run using the Common Workflow Language (CWL).
 Note that logging and saving models/metric is currently not supported using CWL.
 
 ```bash
-conda run -p ./.venv python run-workflow.py -f ./use-cases/mnist/training-workflow-cwl.yml --cwl
+conda run -p ./.venv python run-workflow.py -f ./use-cases/mnist/training-workflow.yml --cwl
 ```
