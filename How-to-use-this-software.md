@@ -10,6 +10,13 @@ git clone git@github.com:interTwin-eu/T6.5-AI-and-ML.git
 
 A new use case/project can be added under `./use-cases` folder.
 
+Build the workflow runner environment:
+
+```bash
+# This will create a local conda environment, located at ./.venv
+make
+```
+
 ## 2. Define a DT workflow
 
 You can define one or more workflows for your DT use case (e.g., ML training, ML inference, other). A workflow is defined through configuration files in the use case subfolder.
