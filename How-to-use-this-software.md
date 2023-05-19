@@ -22,14 +22,14 @@ The classical style is described in the top and is composed of the `datasets` an
 ```yaml
 #Workflow definition in classical style
 datasets:
-  preproc-images-train:
-    location: ./data/mnist/preproc-images-train
+  preproc-images:
+    location: ./data/mnist/preproc-images
   ml-logs:
     location: ./data/mnist/ml-logs
 ```
 
-The datasets section defines the input and output datasets of the workflow. There are two datasets defined in this workflow: `preproc-images-train` and `ml-logs`.
-The `preproc-images-train` dataset is the output of the preprocessing step and contains preprocessed image data for training. The `ml-logs` dataset contains logs generated during machine learning training.
+The datasets section defines the input and output datasets of the workflow. There are two datasets defined in this workflow: `preproc-images` and `ml-logs`.
+The `preproc-images` dataset is the output of the preprocessing step and contains preprocessed image data for training. The `ml-logs` dataset contains logs generated during machine learning training.
 
 The `steps` section defines the two steps of the workflow:
 
@@ -37,7 +37,7 @@ The `steps` section defines the two steps of the workflow:
 steps:
   - preprocessing:
       input: null
-      output: preproc-images-train
+      output: preproc-images
       command: python ./use-cases/mnist/mnist-preproc.py
       env: 
         file: ./use-cases/mnist/preproc-env.yml
@@ -45,20 +45,20 @@ steps:
         source: null
       params: null
   - ml-training:
-      input: preproc-images-train
+      input: preproc-images
       output: ml-logs
       # command: python ./ai/ai-training.py
       command: itwinai train
       env: 
-        file: ./ai/training-env.yml
-        prefix: ./ai/.venv-training
+        file: ./ai/pytorch-env.yml
+        prefix: ./ai/.venv-pytorch
         source: ./ai
       params:
         config: ./use-cases/mnist/mnist-ai.yml
 ```
 
-Step 1 is named `Preprocessing` and uses the `mnist-preproc.py` script to preprocess the MNIST dataset. It takes no input, generates an output dataset named `preproc-images-train`, and uses an environment defined in a YAML file named `preproc-env.yml` located in the `./use-cases/mnist` directory.
-Step 2 is named `ml-training` and and trains a machine learning model using the preprocessed image data generated in the first step. The training is performed using the train command from the `itwinai` tool. The input dataset is `preproc-images-train`, and the output is `ml-logs`. The step uses an environment defined in a YAML file named `training-env.yml` located in the `./ai` directory. The machine learning model is configured using the `mnist-ai.yml` file located in the `./use-cases/mnist` directory.
+Step 1 is named `Preprocessing` and uses the `mnist-preproc.py` script to preprocess the MNIST dataset. It takes no input, generates an output dataset named `preproc-images`, and uses an environment defined in a YAML file named `preproc-env.yml` located in the `./use-cases/mnist` directory.
+Step 2 is named `ml-training` and and trains a machine learning model using the preprocessed image data generated in the first step. The training is performed using the train command from the `itwinai` tool. The input dataset is `preproc-images`, and the output is `ml-logs`. The step uses an environment defined in a YAML file named `pytorch-env.yml` located in the `./ai` directory. The machine learning model is configured using the `mnist-ai.yml` file located in the `./use-cases/mnist` directory.
 
 The CWL style workflow is defined in the bottom of the `training-workflow.yml` file:
 
@@ -82,7 +82,7 @@ preprocessScript:
 
 preprocessOutput:
   class: Directory
-  path: ../../data/mnist/preproc-images-train
+  path: ../../data/mnist/preproc-images
 
 #training step
 trainingConfig:
@@ -91,14 +91,14 @@ trainingConfig:
 
 trainingEnvironment:
   class: Directory
-  path: ../../ai/.venv-training
+  path: ../../ai/.venv-pytorch
 
 trainingCommand: train
 ```
 
 The `workflowFileCWL` section defines the path to the CWL file that contains the workflow definition. The `preprocessEnvironment` section defines the environment required to run the `mnist-preproc.py` script. It is a directory named `.venv-preproc`. The `preprocessScript` section defines the path to the script.
 Training
-The `trainingConfig` section defines the configuration for the machine learning model. It is a file named `mnist-ai.yml` located in the `./use-cases/mnist` directory. The `trainingEnvironment` section defines the environment required to run the machine learning training. It is a directory named `.venv-training` located in the `./ai` directory. The `trainingCommand` section defines the command to run the training.
+The `trainingConfig` section defines the configuration for the machine learning model. It is a file named `mnist-ai.yml` located in the `./use-cases/mnist` directory. The `trainingEnvironment` section defines the environment required to run the machine learning training. It is a directory named `.venv-pytorch` located in the `./ai` directory. The `trainingCommand` section defines the command to run the training.
 
 ## 3. Develop each step
 
@@ -150,9 +150,19 @@ An example configuration file is provided below, where the fields have been repl
 # Configuration file of AI workflows for X use case
 
 # Training configuration
-train-config:
+train:
   type: can be 'lightning' or 'tf', depending whether the neural network is defined in PyTorch Lightning or TensorFlow. At the moment, only 'lightning' is supported.
   path: path to the training configuration (YAML) file. It is in a format coherent with the type of training framework of choice (i.e., lightning or tf).
+
+inference:
+  type: lightning
+  # MLFlow tracking URI
+  tracking_uri: file:./data/mnist/ml-logs
+  # Run ID in MLFlow server: pre-trained model
+  # IMPORTANT: this has to be updated!
+  run_id: e1383711ab42434eb69d67cd281fbf76
+  ckpt_path: model/checkpoints/best-checkpoint/best-checkpoint.ckpt
+  train_config_artifact_path: pl-training.yml 
 
 # Mlflow logger configuration
 logger:
@@ -209,7 +219,7 @@ model:
   class_path: itwinai.plmodels.mnist.LitMNIST # Path to the class of the ML model (PyTorch Lightning) to train 
   # Constructor args for itwinai.plmodels.mnist.LitMNIST
   init_args:
-    data_dir: ./data/mnist/preproc-images-train
+    data_dir: ./data/mnist/preproc-images
     hidden_size: 64
     learning_rate: 0.0002
     batch_size: 32
