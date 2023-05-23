@@ -42,14 +42,6 @@ gantt
     Final presentation                  :milestone, 2023-08-18, 0d
 ```
 
-## News 🔊
-
-Last update - 23 May:
-
-- Created docs webpage
-- Integrated MNIST use case
-- Found new use case from EO (OpenEO)
-
 ## Milestones 🚩
 
 CP: core prototype
