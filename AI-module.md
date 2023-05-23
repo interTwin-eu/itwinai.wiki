@@ -1,10 +1,15 @@
 ## Overview
 
+In this page we outline the versions envisioned for the AI
+module we are going to develop, which is going to support
+for MLOps in digital twin workflows.
+
 ![image](img/user-platform%20interaction.png)
 
 ### `itwinai` - DTE's AI module
 
-Below we present the planned improvements and features for versions of the AI module. At the end of each release, we plan to validate the prototype by deploying it on an HPC centre (e.g., FZJ).
+Below we present the planned improvements and features for versions of the AI module. At the end of each release,
+we plan to validate the prototype by deploying it on an HPC centre (e.g., FZJ).
 
 #### `itwinai v0.0` - Minimal working baseline (MWB)
 

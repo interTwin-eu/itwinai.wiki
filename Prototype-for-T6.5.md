@@ -1,6 +1,7 @@
 ## TL;DR 🏷️
 
-Planning for interTwin AI workflows prototype. Simulate whole AI-centric digital twin workflows, with a special attention to the AI component. The other steps in the workflows are simulated or simplified.
+Planning for interTwin AI workflows prototype. Simulate whole AI-centric digital twin workflows,
+with a special attention to the AI component. The other steps in the workflows are simulated or simplified.
 
 **Goal**: learn by doing (HPC, MLOps), show that steps of a main DT workflows can be containerized.
 
@@ -19,7 +20,8 @@ gantt
     %% todayMarker stroke-width:5px,stroke:#0f0,opacity:0.5
     tickInterval 5day
     %% excludes    weekends
-    %% (`excludes` accepts specific dates in YYYY-MM-DD format, days of the week ("sunday") or "weekends", but not the word "weekdays".)
+    %% (`excludes` accepts specific dates in YYYY-MM-DD format, days of the week ("sunday") or "weekends",
+    %% but not the word "weekdays".)
     
     section Prototype
     Workflow v0 - MWB                   :active, proto0, 2023-04-20, 2023-05-07
@@ -105,7 +107,8 @@ To be allocated:
 
 Emulate DT workflows in an e2e manner. Validate Ai workflows component by iteratively integrating interTwin use cases.
 
-Split the DT workflow in two main steps: prep-processing and ML training. Optionally, we are going to integrate quality/validation capabilities provided by SQAaaS. ML deployment is going to be included in the future.
+Split the DT workflow in two main steps: prep-processing and ML training. Optionally, we are going to integrate
+quality/validation capabilities provided by SQAaaS. ML deployment is going to be included in the future.
 
 ```mermaid
 graph TD
@@ -150,7 +153,8 @@ A training workflow is a composition of *parametrized* transformations applied t
 
 ![image](https://user-images.githubusercontent.com/48362942/233966731-04405404-3760-4b3b-9419-a6e82786bbaa.png)
 
-When data $X_i$ is fixed, we tune the parameters to improve some "goodness" metrics. Differently from standard workflows, ML training has some features which make it nontrivial to express using DAG notation:
+When data $X_i$ is fixed, we tune the parameters to improve some "goodness" metrics. Differently from standard
+workflows, ML training has some features which make it nontrivial to express using DAG notation:
 
 - has loops
 - has human in the loop
