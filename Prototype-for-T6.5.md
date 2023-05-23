@@ -136,15 +136,6 @@ graph TD
 - Solid arrows: workflow direction
 - Dashed arrows: interactions
 
-### Use cases
-
-- Toy use case: MNIST images classification
-- Simplified CERN use case (3D GAN)
-- EO:
-  - CMCC
-  - interTwin: ask EODC, EURAC (Michele Claus), Charis (WP7/4 leader)
-- Data streaming / online ML: Virgo
-
 ### Analysis of ML training workflow
 
 A training workflow is a composition of *parametrized* transformations applied to some input data $X_i$. For instance:
