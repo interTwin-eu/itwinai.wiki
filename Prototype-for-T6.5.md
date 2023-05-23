@@ -7,7 +7,7 @@ with a special attention to the AI component. The other steps in the workflows a
 
 **Deadlines**:
 
-- Workflow v0: 7 May
+- Workflow v0: 25 May
 - Workflow v1: 19 Jun
 - Workflow v2: 18 Aug
 - Workflow v3: 15 Sep (TBD)
@@ -24,9 +24,9 @@ gantt
     %% but not the word "weekdays".)
     
     section Prototype
-    Workflow v0 - MWB                   :active, proto0, 2023-04-20, 2023-05-07
-    Expected v0 release                 :milestone, 2023-05-07, 0d
-    Workflow v1 - CERN                  :proto1, 2023-05-07, 2023-06-19
+    Workflow v0 - MWB                   :active, proto0, 2023-04-20, 2023-05-25
+    Expected v0 release                 :milestone, 2023-05-25, 0d
+    Workflow v1 - CERN                  :proto1, 2023-05-25, 2023-06-19
     Expected v1 release                 :milestone, 2023-06-19, 0d
     Workflow v2 - HPC                   :proto2, 2023-06-19, 2023-08-18
     Expected v2 release                 :milestone, 2023-08-18, 0d
@@ -34,7 +34,7 @@ gantt
     Expected v3 release                 :milestone, 2023-09-15, 0d
  
  section CERN use case
-    3D GAN integration (FZJ)            :3dgan, 2023-05-22, 2023-06-19
+    3D GAN integration (FZJ)            :3dgan, 2023-05-25, 2023-06-19
 
  section Student
     Summer student period               :2023-06-19, 2023-08-18
@@ -44,9 +44,11 @@ gantt
 
 ## News 🔊
 
-Last update - 21 Apr:
+Last update - 23 May:
 
-- Updated work plan: Gantt, activities and features of the prototype.
+- Created docs webpage
+- Integrated MNIST use case
+- Found new use case from EO (OpenEO)
 
 ## Milestones 🚩
 
@@ -58,12 +60,12 @@ HPC: extend to Juelich or other HPC providers
 
 - [x] Split tasks with Alex
 - [x] \[CP\] Decompose DT workflow into its fundamental steps: pre-processing and AI blocks
-- [ ] \[CP\] New features for AI module: [`itwinai v0.0`](AI-module#itwinai-v00---minimal-working-baseline-mwb)
-- [ ] \[CP\] New features for AI module: [`itwinai v0.1`](AI-module#itwinai-v01---consolidated-ai-training)
+- [X] \[CP\] New features for AI module: [`itwinai v0.0`](AI-module#itwinai-v00---minimal-working-baseline-mwb)
+- [X] \[CP\] New features for AI module: [`itwinai v0.1`](AI-module#itwinai-v01---consolidated-ai-training)
 - [ ] \[CP\]  [CWL](https://www.commonwl.org/) workflow composition and engine
-- [ ] \[BP/UC\] Support YAML configuration files
-- [ ] \[UC\] MNIST: image classification
-- [ ] \[CP\] PyTorch support
+- [X] \[BP/UC\] Support YAML configuration files
+- [X] \[UC\] MNIST: image classification
+- [X] \[CP\] PyTorch support
 - [ ] \[HPC\] Deploy and adapt to FZJ
 
 ### 🏆Workflow v1 - Validate on CERN use case
