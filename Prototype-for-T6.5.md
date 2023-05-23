@@ -81,9 +81,9 @@ HPC: extend to Juelich or other HPC providers
 - [ ] Integration with workflow engine (e.g., Airflow)
 - [ ] \[UC\] Integrate VIRGO, if available
 - [ ] \[UC\] Integrate EO use case (one of the following):
-  - [ ] Ask interTwin (e.g., Charis)
+  - [ ] Ask interTwin (e.g., WP4/7 leaders)
   - [ ] CMCC
-  - [ ] EMPP (Ilaria)
+  - [ ] EMPP 
 - [ ] \[UC\] The summer student will integrate an use case
 - [ ] \[HPC\] deploy and adapt to FZJ
 
