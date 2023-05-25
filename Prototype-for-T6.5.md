@@ -54,7 +54,6 @@ HPC: extend to Juelich or other HPC providers
 - [x] \[CP\] Decompose DT workflow into its fundamental steps: pre-processing and AI blocks
 - [X] \[CP\] New features for AI module: [`itwinai v0.0`](AI-module#itwinai-v00---minimal-working-baseline-mwb)
 - [X] \[CP\] New features for AI module: [`itwinai v0.1`](AI-module#itwinai-v01---consolidated-ai-training)
-- [ ] \[CP\]  [CWL](https://www.commonwl.org/) workflow composition and engine
 - [X] \[BP/UC\] Support YAML configuration files
 - [X] \[UC\] MNIST: image classification
 - [X] \[CP\] PyTorch support
@@ -62,6 +61,7 @@ HPC: extend to Juelich or other HPC providers
 
 ### 🏆Workflow v1 - Validate on CERN use case
 
+- [ ] \[CP\]  [CWL](https://www.commonwl.org/) workflow composition and engine
 - [ ] \[CP\] New features for AI module: [`itwinai v0.2`](AI-module#itwinai-v02---import-custom-functionalities)
 - [ ] \[UC\] Integration of CERN use case (TensorFlow) reusing Kalliopi's progress on FZJ.
 - [ ] \[HPC\] deploy and adapt to FZJ
