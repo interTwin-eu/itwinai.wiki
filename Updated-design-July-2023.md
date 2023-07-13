@@ -22,6 +22,7 @@ Challenges of the proposed solution:
 - How to offload computation to HPC systems from Kubeflow in a seamless way is still unknown. @Rakesh has some examples on how this is done in FZJ.
 - Not clear if Kubeflow can support different ML logging strategies, to fulfill different use cases' needs (e.g., MLFLow, WandB). It is not clear how these alternative solutions integrate with Kubeflow's native models registry and ML logs.
 - How to integrate with distributed data lake (shared code, ML logs, etc) is not clear.
+- Use a Docker container as jupyter kernel? Is it possible?
 
 Notes:
 - MLFLow does not support multi-tenancy natively, whereas Kubeflow does.
