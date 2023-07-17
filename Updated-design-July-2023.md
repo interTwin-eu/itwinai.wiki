@@ -26,7 +26,7 @@ Challenges of the proposed solution:
 
 Notes:
 - MLFLow does not support multi-tenancy natively, whereas Kubeflow does.
-- Models registry on Kubeflow:
+- Models registry / ML logs on Kubeflow:
 	- [Kubeflow - WandB integration]( https://docs.wandb.ai/guides/integrations/kubeflow-pipelines-kfp)
 	- [Kubeflow - MLFlow integration](https://invisibl.io/blog/combining-kubeflow-with-model-registries-mlflow-kubernetes-mlops/#:~:text=It%20is%20important%20to%20note,be%20part%20of%20this%20article)
 	- [Kubeflow supports TensorBoards]( https://www.kubeflow.org/docs/components/pipelines/v1/sdk/output-viewer/ ) natively (default logger)
