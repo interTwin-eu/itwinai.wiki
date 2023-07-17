@@ -23,6 +23,11 @@ Challenges of the proposed solution:
 - Not clear if Kubeflow can support different ML logging strategies, to fulfill different use cases' needs (e.g., MLFLow, WandB). It is not clear how these alternative solutions integrate with Kubeflow's native models registry and ML logs.
 - How to integrate with distributed data lake (shared code, ML logs, etc) is not clear.
 - Use a Docker container as jupyter kernel? Is it possible?
+- Launch a Kubeflow pipeline from an external workflow manager:
+  - Kubeflow Pipelines [can be executed from CLI](https://www.kubeflow.org/docs/components/pipelines/v2/run-a-pipeline/#3-run-from-the-kfp-sdk-cli). See more functionalities of [Kubeflow CLI](https://www.kubeflow.org/docs/components/pipelines/v2/cli/).
+  - In principle, this allows to trigger Kubeflow from any workflow manager:
+    - ecFlow defines tasks (steps in a workflow) as [shell commands](https://confluence.ecmwf.int/display/ECFLOW/Defining+the+first+task). See also [this](https://confluence.ecmwf.int/display/ECFLOW/Glossary#term-ecf-script).
+
 
 Notes:
 - MLFLow does not support multi-tenancy natively, whereas Kubeflow does.
