@@ -27,6 +27,7 @@ Challenges of the proposed solution:
   - Kubeflow Pipelines [can be executed from CLI](https://www.kubeflow.org/docs/components/pipelines/v2/run-a-pipeline/#3-run-from-the-kfp-sdk-cli). See more functionalities of [Kubeflow CLI](https://www.kubeflow.org/docs/components/pipelines/v2/cli/).
   - In principle, this allows to trigger Kubeflow from any workflow manager:
     - ecFlow defines tasks (steps in a workflow) as [shell commands](https://confluence.ecmwf.int/display/ECFLOW/Defining+the+first+task). See also [this](https://confluence.ecmwf.int/display/ECFLOW/Glossary#term-ecf-script).
+    - Apache Airflow: TODO
 
 
 Notes:
