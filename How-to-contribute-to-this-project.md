@@ -45,4 +45,4 @@ git rebase main
 
 The rebase command will replay all the commits on your branch as if they were executed on the current "head" of the main branch. Rebasing is of critical importance if you are collaboratively developing the **same** feature, thus you need to be always in sync with the updates on the feature.
 
-Reference and picture credits [here](https://www.atlassian.com/git/tutorials/merging-vs-rebasing).
+Reference and picture credits to [Atlassian's Git guide](https://www.atlassian.com/git/tutorials/merging-vs-rebasing).
