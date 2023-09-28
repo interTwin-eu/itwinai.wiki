@@ -6,7 +6,7 @@ Development is done on the [`dev` branch](https://github.com/interTwin-eu/T6.5-A
 
 **New feature or bug fix**:
 1. Create new GH issue
-2. Create new branch related to that issue
+2. Create new branch related to that issue, branching out from `dev`, **NOT** `main`.
 3. Commit changes to branch
 4. Open a pull request to merge the *changes* into `dev` branch.
 
