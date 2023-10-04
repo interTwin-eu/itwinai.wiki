@@ -36,3 +36,6 @@ Tasks overview (e.g., active tasks and task owners) can be found [at this Kanban
 - [ ] Mock-up for DeepSpeed distributed training of MNIST classifier
 - [ ] Unit/Integration tests for the above (supported by [@matbun](https://github.com/matbun))
 - [ ] Integration into the core API of the above
+
+[@KalliopiTsolaki](https://github.com/KalliopiTsolaki)
+- [ ] Start integration of CERN use case (torch-lightning) into `dev` branch
