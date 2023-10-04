@@ -1,4 +1,4 @@
-The contributors to this repository agreed to implement a [Scrum methodology](https://www.atlassian.com/agile/scrum) (Agile) to manage collaborative DevOps, to foster synchronization, communication and knowledge transfer (e.g., DevOps best practices).
+The contributors to this repository agreed to implement a [Scrum methodology](https://www.atlassian.com/agile/scrum) (Agile) to manage collaborative DevOps, fostering synchronization, communication and knowledge transfer (e.g., DevOps best practices).
 
 A set of reasons advocating for efficient collaborative DevOps can be found [here](https://cernbox.cern.ch/index.php/s/aGf9zeJF9faJhVS).
 
