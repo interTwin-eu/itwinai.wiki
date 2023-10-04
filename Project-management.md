@@ -6,11 +6,11 @@ A summary on how to contribute to this project can be found [here](https://githu
 
 Tasks overview (e.g., active tasks and task owners) can be found [at this Kanban board](https://github.com/orgs/interTwin-eu/projects/3), and below.
 
-## Current sprint 🏃‍♀️🏃‍♂️
+# Current sprint 🏃‍♀️🏃‍♂️
 
 **Deadline**: 18th October 2023
 
-# Tasks 🚩
+## Tasks 🚩
 
 [@matbun](https://github.com/matbun)
 - [ ] PyTorch distributed trainer for MNIST
