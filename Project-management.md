@@ -12,4 +12,25 @@ Tasks overview (e.g., active tasks and task owners) can be found [at this Kanban
 
 # Tasks 🚩
 
-@matbun
+[@matbun](https://github.com/matbun)
+- [ ] PyTorch distributed trainer for MNIST
+- [ ] PyTorch lightning distributed trainer for MNIST
+- [ ] Unit/Integration tests for above
+- [ ] Onboard other developers
+
+[@MrGweep](https://github.com/MrGweep)
+- [ ] Dockerfile for PyTorch and TF base environments (no use case custom dependency requirements)
+- [ ] Docker images for MNIST (torch-based)
+- [ ] Vertical integration of torch distributed (MNIST) into SLURM (startscript) and K8s (Pod file) with containerized envs
+- [ ] (optional, TBD) automated `docker build` with GH actions
+- [ ] (optional, TBD) automated integration tests for containerized envs
+
+[@r-sarma](https://github.com/r-sarma)
+- [ ] Mock-up for training a MNIST classifier with Kubeflow pipelines, using Kubeflow's Python APIs.
+- [ ] Mock-up for Kubeflow pipelines to demonstrate the execution of our [custom pipeline definition](https://github.com/interTwin-eu/T6.5-AI-and-ML/blob/dev/use-cases/mnist/torch/pipeline.yaml)  with Kubeflow, with MNIST use case
+
+[@MarioRuettgers](https://github.com/MarioRuettgers)
+- [ ] Mock-up for Horovod distributed training of MNIST classifier
+- [ ] Mock-up for DeepSpeed distributed training of MNIST classifier
+- [ ] Unit/Integration tests for the above (supported by [@matbun](https://github.com/matbun))
+- [ ] Integration into the core API of the above
