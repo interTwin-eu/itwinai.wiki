@@ -10,6 +10,8 @@ Tasks overview (e.g., active tasks and task owners) can be found [at this Kanban
 
 **Deadline**: 18th October 2023
 
+**Parent milestone**: 1st November 2023. [See details](https://github.com/interTwin-eu/T6.5-AI-and-ML/milestone/9).
+
 ## Tasks 🚩
 
 [@matbun](https://github.com/matbun)
