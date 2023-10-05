@@ -15,7 +15,7 @@ Tasks overview (e.g., active tasks and task owners) can be found [at this Kanban
 ## Tasks 🚩
 
 [@matbun](https://github.com/matbun)
-- [ ] PyTorch distributed trainer for MNIST
+- [x] PyTorch distributed trainer for MNIST
 - [ ] PyTorch lightning distributed trainer for MNIST
 - [ ] Unit/Integration tests for above
 - [ ] Onboard other developers
