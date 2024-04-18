@@ -97,6 +97,7 @@ To be allocated:
 - [ ] \[CP\] Advanced ML validation tools (e.g., [Deep Checks](https://deepchecks.com/))
 - [ ] \[CP\] Deployment of pre-trained ML model
 - [ ] \[CP\] New features for AI module: [`itwinai v0.5`](AI-module#itwinai-v05---kubernetes)
+-->
 
 ## Notes 📝
 
@@ -149,4 +150,3 @@ Conversely, the deployment requires no tuning, thus it is more streamlined:
 
 ![image](https://user-images.githubusercontent.com/48362942/233966667-dc273121-2996-49eb-b119-da8a23720652.png)
 
--->
