@@ -38,6 +38,7 @@ Notes:
 	- [Kubeflow supports TensorBoards]( https://www.kubeflow.org/docs/components/pipelines/v1/sdk/output-viewer/ ) natively (default logger)
 
 
+<!--
 ## Tasks
 
 ### Rakesh
@@ -47,3 +48,4 @@ Notes:
 ### Matteo
 - Understand Kubeflow technicalities and how to use the built-in models registry
 - Help Kalliopi with the migration of CERN use case on Kubleflow, following this [example](https://g4fastsim.web.cern.ch/docs/ML_Deployment_Kubeflow/Training_pipeline/).
+-->
