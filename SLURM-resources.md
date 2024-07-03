@@ -45,7 +45,7 @@ Once resources are available, the command will return a `JOBID`. Use it to jump 
 ```bash
 run --jobid JOBID --overlap --pty /bin/bash
 
-# Check that you have 4 GPUs
+# Check that you are in the compute node and you have 4 GPUs
 nvidia-smi
 ```
 
