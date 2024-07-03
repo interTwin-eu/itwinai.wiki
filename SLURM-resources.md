@@ -56,3 +56,10 @@ Eventually, remember to load the correct environment modules before activating t
 Before running a job, SLURM will set some environment variables in the job environment.
 
 See here a table of them: https://www.glue.umd.edu/hpcc/help/slurmenv.html
+
+## Job arrays
+
+Job arrays allow to conveniently submit a collection of similar and independent jobs.
+
+To know more, see this: https://slurm.schedmd.com/job_array.html
+Job array example: https://guiesbibtic.upf.edu/recerca/hpc/array-jobs
