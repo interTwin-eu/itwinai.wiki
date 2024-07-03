@@ -2,7 +2,10 @@ Here you can find a minimal set of resources to use SLURM job scheduler on an HP
 
 What is SLURM? See this quickstart: https://slurm.schedmd.com/quickstart.html
 
-SLURM cheatsheet: https://slurm.schedmd.com/pdfs/summary.pdf
+SLURM cheatsheets:
+
+- https://slurm.schedmd.com/pdfs/summary.pdf
+- https://www.carc.usc.edu/user-information/user-guides/hpc-basics/slurm-cheatsheet
 
 ## Commands
 
