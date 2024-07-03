@@ -16,6 +16,8 @@ SLURM cheatsheets:
 - `scancel JOBID`: cancel job with `JOBID` id.
 - `scancel -u USERNAME`: cancel all jobs of `USERNAME` user.
 - `srun`: is used to execute a command in a SLURM job script. Example: `srun python train.py`.
+- `sacct -j JOBID`: Get job stats after completion
+
 
 More commands here: https://docs.rc.fas.harvard.edu/kb/convenient-slurm-commands/
 
