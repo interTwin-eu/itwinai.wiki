@@ -5,7 +5,7 @@ SLURM quickstart: https://slurm.schedmd.com/quickstart.html
 ## Commands
 
 - `sinfo`: get cluster status (e.g., number of free nodes at the moment).
-- `squeue -u USERNAME`: queue of jobs of `USERNAME` user.
+- `squeue -u USERNAME`: visualize the queue of jobs of `USERNAME` user.
 - `sbatch JOBSCRIPT`: submit a [job script](#job-scripts-for-batch-jobs) to the SLURM queue.
 - `scontrol show job JOBID`: get detailed info of job with `JOBID` id.
 - `scancel JOBID`: cancel job with `JOBID` id.
