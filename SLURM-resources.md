@@ -10,7 +10,7 @@ SLURM quickstart: https://slurm.schedmd.com/quickstart.html
 - `scontrol show job JOBID`: get detailed info of job with `JOBID` id.
 - `scancel JOBID`: cancel job with `JOBID` id.
 - `scancel -u USERNAME`: cancel all jobs of `USERNAME` user.
-- `srun`: is used to execute a command in a SLURM job script.
+- `srun`: is used to execute a command in a SLURM job script. Example: `srun python train.py`.
 
 More commands here: https://docs.rc.fas.harvard.edu/kb/convenient-slurm-commands/
 SLURM commands on JSC: https://apps.fz-juelich.de/jsc/hps/juwels/batchsystem.html#slurm-commands
