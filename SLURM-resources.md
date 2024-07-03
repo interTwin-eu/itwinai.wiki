@@ -16,7 +16,16 @@ SLURM commands on JSC: https://apps.fz-juelich.de/jsc/hps/juwels/batchsystem.htm
 
 ## Job scripts for batch jobs
 
+## Check job status
 
+Once a job is submitted to the SLURM queue, it goes through a number of states before finishing.
+You can check in which state is a job of interest using the following command:
+
+```bash
+scontrol show job JOBID
+```
+
+To interpret the state code, use this guide: https://confluence.cscs.ch/display/KB/Meaning+of+Slurm+job+state+codes 
 
 ## Interactive shell on a compute node
 
