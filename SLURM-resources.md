@@ -1,6 +1,8 @@
 Here you can find a minimal set of resources to use SLURM job scheduler on an HPC cluster.
 
-SLURM quickstart: https://slurm.schedmd.com/quickstart.html
+What is SLURM? See this quickstart: https://slurm.schedmd.com/quickstart.html
+
+SLURM cheatsheet: https://slurm.schedmd.com/pdfs/summary.pdf
 
 ## Commands
 
