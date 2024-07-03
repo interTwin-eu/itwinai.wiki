@@ -1,5 +1,7 @@
 Here you can find a minimal set of resources to use SLURM job scheduler on an HPC cluster.
 
+SLURM quickstart: https://slurm.schedmd.com/quickstart.html
+
 ## Commands
 
 - `sinfo`: get cluster status (e.g., number of free nodes at the moment).
@@ -10,9 +12,34 @@ Here you can find a minimal set of resources to use SLURM job scheduler on an HP
 - `scancel -u USERNAME`: cancel all jobs of `USERNAME` user.
 
 More commands here: https://docs.rc.fas.harvard.edu/kb/convenient-slurm-commands/
+SLURM commands on JSC: https://apps.fz-juelich.de/jsc/hps/juwels/batchsystem.html#slurm-commands
 
 ## Job scripts for batch jobs
 
+
+
 ## Interactive shell on a compute node
 
+Allocate a compute node with 4 GPUs on JSC supercomputer:
+
+```bash
+salloc --account=intertwin --partition=batch --nodes=1 --ntasks-per-node=1 --cpus-per-task=4 --gpus-per-node=4 --time=01:00:00
+```
+
+Once resources are available, the command will return a `JOBID`. Use it to jump into the compute node with the 4 GPUs in this way:
+
+```bash
+run --jobid JOBID --overlap --pty /bin/bash
+
+# Check that you have 4 GPUs
+nvidia-smi
+```
+
+Eventually, remember to load the correct environment modules before activating the python virtual environment.
+
+
 ## Environment variables
+
+Before running a job, SLURM will set some environment variables in the job environment.
+
+See here a table of them: https://www.glue.umd.edu/hpcc/help/slurmenv.html
