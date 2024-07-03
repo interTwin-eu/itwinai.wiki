@@ -1,4 +1,4 @@
-Welcome to the T6.5-AI-and-ML wiki!
+Welcome to the itwinai wiki!
 
 In this wiki we maintain the materials dedicated to project management,
 which allow use to share the status of the project with our collaborators.
