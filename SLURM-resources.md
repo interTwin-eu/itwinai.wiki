@@ -16,6 +16,10 @@ SLURM commands on JSC: https://apps.fz-juelich.de/jsc/hps/juwels/batchsystem.htm
 
 ## Job scripts for batch jobs
 
+SLURM job scripts are regular shell files enriched with some `#SBATCH` directives at the top.
+
+To know more, see this: https://www.osc.edu/book/export/html/2861
+
 ## Check job status
 
 Once a job is submitted to the SLURM queue, it goes through a number of states before finishing.
